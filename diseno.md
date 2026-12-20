@@ -1,7 +1,7 @@
-# [Nombre provisional]
+# Codec (nombre provisional)
 
 ## Qué es
-Juego de vida online y asíncrono para Android y PC.
+Juego de vida online, asíncrono Y futurista para Android y PC.
 Cada jugador controla a un personaje que trabaja, gana dinero, compra cosas,
 sube de estatus y se relaciona con otros jugadores.
 Se juega en sesiones cortas: das una orden ("trabajar 2 horas"), cierras el juego
@@ -62,8 +62,7 @@ Lo mínimo para jugar 10 minutos:
 
 ## Pendiente de decidir
 
-# Codec (nombre provisional)
 - [x] Ambientación: futurista
-- [x] Gastos fijos: ¿acepto la propuesta?
-- [x] Cómo baja el estatus: ¿acepto la propuesta?
+- [x] Gastos fijos
+- [x] Cómo baja el estatus
 - [x] Qué cuenta como "logro"
