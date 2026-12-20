@@ -23,10 +23,10 @@ Trabajar → ganar dinero → comprar cosas → el personaje está más contento
 |---|---|---|
 | Dinero | Trabajando. (Más adelante: invirtiendo) | Compras y gastos fijos (PROPUESTA: alquiler y comida diarios) |
 | Felicidad (0-100) | Logros y compras | Decaimiento: baja con el tiempo si no haces nada interesante |
-| Estatus | Socializando, logros y fama | PROPUESTA: baja poco a poco si estás inactivo |
+| Estatus | Socializando, logros, fama. Con felicidad alta sube más rápido | Baja poco a poco si estás inactivo |
 
 ## Reglas clave
-- **El servidor manda:** todos los cálculos (dinero, combates, tiempos) los hace el servidor, nunca la app. Así se evitan trampas.
+- **El servidor manda:** todos los cálculos (dinero, tiempos) los hace el servidor, nunca la app. Así se evitan trampas.
 - **Tiempo real:** las acciones tardan tiempo de verdad (un turno de trabajo dura X horas).
 - **Felicidad alta → mejores trabajos y más estatus.**
 
@@ -60,6 +60,15 @@ Lo mínimo para jugar 10 minutos:
 | Despliegue | Git, GitHub, Docker | Control de versiones, poner el juego online |
 | Móvil | Capacitor o Android nativo | App Android (se decide más adelante) |
 
+## Logros
+- Mi primera casa
+- Mi primer vehiculo
+
+## Ideas para el futuro
+- Llega el nivel maximo de afecto con una persona
+- Adios miedo ( tu primera inversion)
+- Pesca tu primer pez
+- Alimenta por primera vez a las palomas
 ## Pendiente de decidir
 
 - [x] Ambientación: futurista
